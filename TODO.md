@@ -1,0 +1,16 @@
+- [x] Tambah tokens warna dark di `lib/core/theme/colors.dart`
+- [x] Tambah `darkTheme` di `lib/core/theme/app_theme.dart`
+- [x] Pastikan `main.dart` memakai `AppTheme.darkTheme`
+- [x] Rapikan `add_task_screen.dart` agar teks assignee terbaca (tidak hitam di dark bg)
+- [x] Ubah `task_detail_screen.dart` jadi gaya dark
+- [x] Ubah `dashboard_screen.dart` jadi gaya dark
+- [x] Ubah `projects_screen.dart` jadi gaya dark
+- [x] Ubah `notifications_screen.dart` jadi gaya dark
+- [x] Buat `profile_screen.dart` versi dark
+- [x] Buat `create_project_screen.dart` versi dark
+- [x] Buat `project_board_screen.dart` versi dark (termasuk TabBar & cards)
+- [ ] Terapkan FULL dark juga ke screen lain yang masih light (login/register dan shared lainnya jika ada)
+- [ ] Pastikan tidak ada lagi halaman yang masih pakai background putih & teks hitam
+- [ ] Jalankan `flutter test` (jika ada)
+- [ ] Jalankan `flutter run` dan verifikasi visual
+

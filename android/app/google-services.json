@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "858478674102",
+    "project_id": "boardlyapp-85c68",
+    "storage_bucket": "boardlyapp-85c68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858478674102:android:5f425b02c0e6e7500d2617",
+        "android_client_info": {
+          "package_name": "com.example.boardly_apk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBitUsFKin2v0k7HU7eK8swl6mFnbo3t3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:858478674102:android:a31be5aaf3e647f10d2617",
+        "android_client_info": {
+          "package_name": "com.example.boardly_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBitUsFKin2v0k7HU7eK8swl6mFnbo3t3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
